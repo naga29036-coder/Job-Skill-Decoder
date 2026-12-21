@@ -74,7 +74,7 @@ Job Skill Decoder aims to:
 
 ## 👥 Team Members
 
-Add your team members' names here.
+kusuma,keerthana,mahesh,prirtham
 
 ## 📄 Project Status
 
